@@ -1,0 +1,33 @@
+{
+ "n": 4749,
+ "name": "Children's Theatre Curator",
+ "function": "children's theatre curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#8be9fd",
+ "layout": "wings",
+ "port": 47490,
+ "defaults": [
+  48.0,
+  12.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  36.0,
+  3.6,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (children's shows)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 20 l9 20 22 2 -16 15 5 22 -20 -12 -20 12 5 -22 -16 -15 22 -2 Z\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"52\" cy=\"54\" r=\"3.5\" fill=\"#8be9fd\"/><circle cx=\"68\" cy=\"54\" r=\"3.5\" fill=\"#8be9fd\"/></svg>"
+}
