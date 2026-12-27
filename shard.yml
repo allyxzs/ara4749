@@ -1,0 +1,10 @@
+name: ara4749
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Children's Theatre Curator — children's theatre curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4749, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4749:
+    main: src/main.cr
